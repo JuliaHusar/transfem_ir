@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE LexicalResource SYSTEM "http://globalwordnet.github.io/schemas/WN-LMF-1.1.dtd">
+<LexicalResource xmlns:dc="https://globalwordnet.github.io/schemas/dc/">
+
+  <LexiconExtension id="trans-terminology"
+                    label="Trans terminology"
+                    language="en"
+                    email="juliahusar03@gmail.com@example.com"
+                    license="https://creativecommons.org/licenses/by/4.0/"
+                    version="1.0"
+                    url="https://example.com">
+
+    <Extends id="omw-en" version="2.0"/>
+
+
+    <LexicalEntry id="trans-rectal_administration-v">
+      <Lemma writtenForm="rectal administration" partOfSpeech="v"/>
+      <Sense id="trans-rectal_administration-v-1" synset="trans-0001-v"/>
+    </LexicalEntry>
+
+    <LexicalEntry id="trans-boof-v">
+      <Lemma writtenForm="boof" partOfSpeech="v"/>
+      <Sense id="trans-boof-v-1" synset="trans-0002-v"/>
+    </LexicalEntry>
+
+
+    <Synset id="trans-0001-v" ili="" partOfSpeech="v" lexfile="verb.body">
+      <Definition>administer a substance by way of the rectum</Definition>
+      <SynsetRelation relType="hypernym" target="omw-en-00081072-v"/>
+      <SynsetRelation relType="hyponym"  target="trans-0002-v"/>
+    </Synset>
+
+    <Synset id="trans-0002-v" ili="" partOfSpeech="v" lexfile="verb.body">
+      <Definition>administer a substance rectally (slang)</Definition>
+      <SynsetRelation relType="hypernym" target="trans-0001-v"/>
+    </Synset>
+
+    <ExternalSynset id="omw-en-00081072-v">
+      <SynsetRelation relType="hyponym" target="trans-0001-v"/>
+    </ExternalSynset>
+
+  </LexiconExtension>
+</LexicalResource>
