@@ -7,7 +7,7 @@
                     language="en"
                     email="juliahusar03@gmail.com"
                     license="https://creativecommons.org/licenses/by/4.0/"
-                    version="1.0"
+                    version="2.0"
                     url="https://example.com">
 
     <Extends id="omw-en" version="2.0"/>
@@ -18,8 +18,10 @@
       <Sense id="trans-rectal_administration-v-1" synset="trans-0001-v"/>
     </LexicalEntry>
 
-    <LexicalEntry id="trans-boof-v">
+    <LexicalEntry id="trans-boof-v" index="boof">
       <Lemma writtenForm="boof" partOfSpeech="v"/>
+      <Form writtenForm="boofed" />
+      <Form writtenForm="boofing" />
       <Sense id="trans-boof-v-1" synset="trans-0002-v"/>
     </LexicalEntry>
 
@@ -53,9 +55,6 @@
       <SynsetRelation target="omw-en-00550823-v" relType="hypernym"/>
     </Synset>
 
-  <ExternalSynset id="omw-en-00081072-v">
-    <SynsetRelation target="trans-0001-v" relType="hyponym"/>
-  </ExternalSynset>
 <ExternalSynset id="omw-en-14740094-n"/>
 <ExternalSynset id="omw-en-00550823-v"/>
 
