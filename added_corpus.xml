@@ -5,7 +5,7 @@
   <LexiconExtension id="trans-terminology"
                     label="Trans terminology"
                     language="en"
-                    email="juliahusar03@gmail.com@example.com"
+                    email="juliahusar03@gmail.com"
                     license="https://creativecommons.org/licenses/by/4.0/"
                     version="1.0"
                     url="https://example.com">
@@ -29,14 +29,10 @@
     </LexicalEntry>
 
     <ExternalLexicalEntry id="omw-en-transition-v">
-      <Lemma writtenForm="transition" partOfSpeech="v" />
-      <Sense id="trans-transition-v-4" synset="trans-0004-v">
-        <SenseRelation target="omw-en-transition-07358576-n" relType="derivation" />
-        <SenseRelation target="omw-en-transition-07415730-n" relType="derivation" />
-      <Sense/>
+      <Sense id="trans-transition-v-4" synset="trans-0004-v" />
     </ExternalLexicalEntry>
 
-    <Synset id="trans-0001-v" ili="" partOfSpeech="v" members="trans-rectal_administration-v-1" lexfile="verb.body">
+    <Synset id="trans-0001-v" ili="" partOfSpeech="v" members="trans-rectal_administration-v" lexfile="verb.body">
       <Definition>administer a substance by way of the rectum</Definition>
       <SynsetRelation target="omw-en-00081072-v" relType="hypernym"/>
       <SynsetRelation target="trans-0002-v" relType="hyponym"/>
@@ -47,20 +43,24 @@
       <SynsetRelation target="trans-0001-v" relType="hypernym"/>
     </Synset>
 
-    <Synset id="trans-003-n" ili="" partOfSpeech="n" members="trans-valerate-n" lexfile="noun.substance">
+    <Synset id="trans-0003-n" ili="" partOfSpeech="n" members="trans-valerate-n" lexfile="noun.substance">
       <Definition>The conjugate base of valeric acid</Definition>
-      <SynsetRelation target="omw-en-14740094-n" relType="hyponym"/>
+      <SynsetRelation target="omw-en-14740094-n" relType="hypernym"/>
     </Synset>
 
-    <Synset id="trans-0004-v" ili="" partOfSpeech="v" members="trans-transition-v-4" lexfile="verb.change" dc:identifier="transition.v.03">
-      <definition>To transition from one gender to another</definition>
-      <SynsetRelation target="trans-0001-v" relType="hyponym"/>
+    <Synset id="trans-0004-v" ili="" partOfSpeech="v" members="omw-en-transition-v" lexfile="verb.change" dc:identifier="transition.v.03">
+      <Definition>To transition from one gender to another</Definition>
+      <SynsetRelation target="omw-en-00550823-v" relType="hypernym"/>
     </Synset>
 
-    <ExternalSynset id="omw-en-00081072-v">
-      <SynsetRelation target="omw-en-01202514-s" relType="entail"/>
-      <SynsetRelation target="omw-en-10725893-n" relType="hypernym"/>
-    </ExternalSynset>
+  <ExternalSynset id="omw-en-00081072-v">
+    <SynsetRelation target="trans-0001-v" relType="hyponym"/>
+  </ExternalSynset>
+<ExternalSynset id="omw-en-14740094-n"/>
+<ExternalSynset id="omw-en-00550823-v"/>
 
+<ExternalSynset id="omw-en-00081072-v">
+  <SynsetRelation target="trans-0001-v" relType="hyponym"/>
+</ExternalSynset>
   </LexiconExtension>
 </LexicalResource>
