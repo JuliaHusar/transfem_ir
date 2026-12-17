@@ -34,6 +34,10 @@
       <Sense id="trans-transition-v-4" synset="trans-0004-v" />
     </ExternalLexicalEntry>
 
+    <ExternalLexicalEntry id="omw-en-transition-n">
+      <Sense id="trans-transition-n-5" synset="trans-0005-n" />
+    </ExternalLexicalEntry>
+
     <Synset id="trans-0001-v" ili="" partOfSpeech="v" members="trans-rectal_administration-v" lexfile="verb.body">
       <Definition>administer a substance by way of the rectum</Definition>
       <SynsetRelation target="omw-en-00081072-v" relType="hypernym"/>
@@ -55,8 +59,15 @@
       <SynsetRelation target="omw-en-00550823-v" relType="hypernym"/>
     </Synset>
 
+    <Synset id="trans-0005-n" ili="" partOfSpeech="n" members="omw-en-transition-n" lexfile="noun.act" dc:identifier="transition.n.05">
+      <Definition>The process by which one transitions</Definition>
+      <SynsetRelation target="omw-en-07358576-n" relType="hypernym"/>
+    </Synset>
+
+
 <ExternalSynset id="omw-en-14740094-n"/>
 <ExternalSynset id="omw-en-00550823-v"/>
+<ExternalSynset id="omw-en-07358576-n"/>
 
 <ExternalSynset id="omw-en-00081072-v">
   <SynsetRelation target="trans-0001-v" relType="hyponym"/>
